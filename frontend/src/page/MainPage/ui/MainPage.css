@@ -1,0 +1,36 @@
+.MainPage {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.MainPageCard {
+    overflow-y: scroll;
+    padding: 32px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    min-height: 550px;
+    min-width: 300px;
+    height: 90%;
+    width: 90%;
+}
+
+.MainPageTexts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.MainPageBtn{
+    display: flex;
+    width: 85px;
+}
+
+.Skeleton {
+    margin-left: 4px;
+    width: 80px;
+    height: 20px;
+}
